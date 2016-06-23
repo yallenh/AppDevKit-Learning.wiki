@@ -1,5 +1,5 @@
 Welcome to the AppDevKit-Learning wiki!
-
+`
 Five parts:
 1. common: height/width definition for orientation
 2. ui
@@ -12,4 +12,4 @@ Strength:
 2. optimized: reduce IO, cpu computation
 3. compatibility
 4. low dependency
-
+`
