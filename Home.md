@@ -14,3 +14,5 @@ Welcome to the AppDevKit-Learning wiki!
 3. compatibility
 4. low dependency
 
+
+https://yahoo.jiveon.com/docs/DOC-111031
